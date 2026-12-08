@@ -1,6 +1,6 @@
 {
   "name": "korean-interest-rate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "대출금리와 국제 금리를 조회하는 Node.js 라이브러리 | Look up Korean loan interest rates and international benchmark rates.",
   "keywords": [
     "korean",
